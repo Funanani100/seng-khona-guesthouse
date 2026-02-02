@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking - Seng'Khona Guesthouse</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html" aria-label="Seng'Khona Guesthouse Home">
+                    <h1>Seng'Khona<span>Guesthouse</span></h1>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="rooms.html" class="nav-link">Rooms</a></li>
+                <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li class="nav-item"><a href="booking.html" class="nav-link active">Booking</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" aria-label="Mobile menu toggle" role="button" tabindex="0">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Booking Hero -->
+    <section class="page-hero" aria-label="Book Your Stay">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h2 class="hero-title">Book Your Stay</h2>
+                <p class="hero-subtitle">Secure your perfect getaway with our easy booking process</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="section booking-section">
+        <div class="container">
+            <div class="booking-container">
+                <div class="booking-form-container">
+                    <h2 class="section-title">Reservation Form</h2>
+                    <p class="section-subtitle">Please fill in your details below</p>
+                    
+                    <form id="booking-form" class="booking-form">
+                        <!-- Personal Information -->
+                        <div class="form-section">
+                            <h3><i class="fas fa-user"></i> Personal Information</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="full-name">Full Name *</label>
+                                    <input type="text" id="full-name" name="full-name" required placeholder="Enter your full name">
+                                    <div class="error-message" id="name-error"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                                    <div class="error-message" id="email-error"></div>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="phone">Phone Number *</label>
+                                    <input type="tel" id="phone" name="phone" required placeholder="0769231586">
+                                    <div class="error-message" id="phone-error"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="guests">Number of Guests *</label>
+                                    <select id="guests" name="guests" required>
+                                        <option value="">Select guests</option>
+                                        <option value="1">1 Guest</option>
+                                        <option value="2">2 Guests</option>
+                                        <option value="3">3 Guests</option>
+                                        <option value="4">4 Guests</option>
+                                        <option value="5">5 Guests</option>
+                                        <option value="6+">6+ Guests</option>
+                                    </select>
+                                    <div class="error-message" id="guests-error"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Stay Details -->
+                        <div class="form-section">
+                            <h3><i class="fas fa-calendar-alt"></i> Stay Details</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="check-in">Check-in Date *</label>
+                                    <input type="date" id="check-in" name="check-in" required>
+                                    <div class="error-message" id="checkin-error"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="check-out">Check-out Date *</label>
+                                    <input type="date" id="check-out" name="check-out" required>
+                                    <div class="error-message" id="checkout-error"></div>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="room-type">Room Type *</label>
+                                    <select id="room-type" name="room-type" required>
+                                        <option value="">Select room type</option>
+                                        <option value="standard">Standard Room - R119/night</option>
+                                        <option value="deluxe">Deluxe Room - R149/night</option>
+                                        <option value="executive">Executive Suite - R229/night</option>
+                                        <option value="family">Family Suite - R279/night</option>
+                                        <option value="presidential">Presidential Suite - R399/night</option>
+                                    </select>
+                                    <div class="error-message" id="room-error"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="nights">Number of Nights</label>
+                                    <input type="number" id="nights" name="nights" min="1" max="30" value="1" readonly>
+                                    <div class="error-message" id="nights-error"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Special Requests -->
+                        <div class="form-section">
+                            <h3><i class="fas fa-concierge-bell"></i> Special Requests</h3>
+                            <div class="form-group full-width">
+                                <label for="requests">Special Requests or Comments</label>
+                                <textarea id="requests" name="requests" rows="4" placeholder="Any special requests, dietary requirements, or additional information..."></textarea>
+                            </div>
+                            <div class="form-group full-width">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="newsletter" name="newsletter">
+                                    <span>Subscribe to our newsletter for special offers and updates</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="terms" name="terms" required>
+                                    <span>I agree to the <a href="#">terms and conditions</a> *</span>
+                                </label>
+                                <div class="error-message" id="terms-error"></div>
+                            </div>
+                        </div>
+
+                        <!-- Price Summary -->
+                        <div class="price-summary">
+                            <h3>Price Summary</h3>
+                            <div class="summary-row">
+                                <span>Room Rate:</span>
+                                <span id="room-rate">R0.00</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Number of Nights:</span>
+                                <span id="summary-nights">0</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Tax (10%):</span>
+                                <span id="tax-amount">R0.00</span>
+                            </div>
+                            <div class="summary-row total">
+                                <span>Total Amount:</span>
+                                <span id="total-amount">R0.00</span>
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <div class="form-submit">
+                            <button type="submit" class="btn btn-primary btn-large">Complete Reservation</button>
+                            <p class="form-note">* Required fields. You'll receive a confirmation email within 24 hours.</p>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Booking Sidebar -->
+                <div class="booking-sidebar">
+                    <div class="sidebar-card">
+                        <h3><i class="fas fa-info-circle"></i> Booking Information</h3>
+                        <ul class="sidebar-info">
+                            <li><i class="fas fa-check-circle"></i> Best price guarantee</li>
+                            <li><i class="fas fa-check-circle"></i> No booking fees</li>
+                            <li><i class="fas fa-check-circle"></i> Free cancellation up to 7 days before arrival</li>
+                            <li><i class="fas fa-check-circle"></i> 24/7 customer support</li>
+                            <li><i class="fas fa-check-circle"></i> Secure payment processing</li>
+                        </ul>
+                    </div>
+                    <div class="sidebar-card">
+                        <h3><i class="fas fa-phone-alt"></i> Need Help?</h3>
+                        <p>Our reservation team is here to assist you:</p>
+                        <p class="contact-highlight"><i class="fas fa-phone"></i> 0769231586</p>
+                        <p class="contact-highlight"><i class="fas fa-envelope"></i> reservations@Seng'Khonaguesthouse.com</p>
+                        <p>Available 24/7 for your convenience</p>
+                    </div>
+                    <div class="sidebar-card">
+                        <h3><i class="fas fa-percentage"></i> Special Offers</h3>
+                        <div class="offer-item">
+                            <h4>Stay 3 Nights, Get 1 Free</h4>
+                            <p>Book a minimum of 3 nights and receive the 4th night free. Valid until December 2024.</p>
+                        </div>
+                        <div class="offer-item">
+                            <h4>Weekend Getaway</h4>
+                            <p>15% off all Friday and Saturday stays. Use code: WEEKEND15 at checkout.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Confirmation Modal (hidden by default) -->
+    <div class="modal" id="confirmation-modal" aria-hidden="true" role="dialog" aria-label="Booking confirmation">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal">&times;</button>
+            <div class="modal-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2>Booking Confirmed!</h2>
+            <p id="confirmation-message">Thank you for your reservation. A confirmation email has been sent to your email address.</p>
+            <div class="modal-summary">
+                <p><strong>Reservation ID:</strong> <span id="reservation-id">SG-2024-001</span></p>
+                <p><strong>Check-in:</strong> <span id="summary-checkin">Not specified</span></p>
+                <p><strong>Check-out:</strong> <span id="summary-checkout">Not specified</span></p>
+                <p><strong>Room Type:</strong> <span id="summary-room">Not specified</span></p>
+                <p><strong>Total Amount:</strong> <span id="summary-total">R0.00</span></p>
+            </div>
+            <div class="modal-actions">
+                <button class="btn btn-secondary" id="print-reservation">Print Reservation</button>
+                <button class="btn btn-primary" id="return-home">Return to Homepage</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Seng'Khona Guesthouse</h3>
+                    <p>Experience luxury and tranquility in our beautifully appointed guesthouse. Your perfect getaway awaits.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Follow us on Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Follow us on Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Follow us on Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Check our reviews on TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rooms.html">Rooms & Suites</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="booking.html">Booking</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 32 Douglas St, Horizon View, Roodepoort, 1724</p>
+                    <p><i class="fas fa-phone"></i> (+27) 76 923 1586</p>
+                    <p><i class="fas fa-envelope"></i> info@Seng'Khonaguesthouse.com</p>
+                    <p><i class="fas fa-clock"></i> Front Desk: 24/7</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe for special offers and updates</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" aria-label="Email for newsletter subscription">
+                        <button type="submit" class="btn btn-small">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Seng'Khona Guesthouse. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

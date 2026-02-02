@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms & Suites - Seng'Khona Guesthouse</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html" aria-label="Seng'Khona Guesthouse Home">
+                    <h1>Seng'Khona<span>Guesthouse</span></h1>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="rooms.html" class="nav-link active">Rooms</a></li>
+                <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li class="nav-item"><a href="booking.html" class="nav-link">Booking</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" aria-label="Mobile menu toggle" role="button" tabindex="0">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Rooms Hero -->
+    <section class="page-hero" aria-label="Our Rooms and Suites">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h2 class="hero-title">Our Rooms & Suites</h2>
+                <p class="hero-subtitle">Luxurious accommodations designed for your comfort</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Grid -->
+    <section class="section rooms-full">
+        <div class="container">
+            <div class="rooms-filter">
+                <button class="filter-btn active" data-filter="all">All Rooms</button>
+                <button class="filter-btn" data-filter="standard">Standard</button>
+                <button class="filter-btn" data-filter="deluxe">Deluxe</button>
+                <button class="filter-btn" data-filter="suite">Suites</button>
+                <button class="filter-btn" data-filter="family">Family</button>
+            </div>
+            
+            <div class="rooms-container">
+                <!-- Room 1 -->
+                <div class="room-card-full" data-category="standard">
+                    <div class="room-image-large">
+                        <div class="image-placeholder" aria-label="Standard Room">
+                            <i class="fas fa-bed"></i>
+                            <p>Standard Room</p>
+                        </div>
+                    </div>
+                    <div class="room-details">
+                        <h3>Standard Room</h3>
+                        <p class="room-description">Comfortable and cozy room perfect for solo travelers or couples. Features a queen-size bed, work desk, and ensuite bathroom.</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-user"></i> 2 Guests</span>
+                            <span><i class="fas fa-bed"></i> Queen Bed</span>
+                            <span><i class="fas fa-ruler-combined"></i> 25 m²</span>
+                            <span><i class="fas fa-wifi"></i> Free WiFi</span>
+                            <span><i class="fas fa-tv"></i> Smart TV</span>
+                            <span><i class="fas fa-snowflake"></i> Air Conditioning</span>
+                        </div>
+                        <div class="room-price-full">
+                            <div class="price">R369<span>/night</span></div>
+                            <a href="booking.html" class="btn btn-primary">Book This Room</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 2 -->
+                <div class="room-card-full" data-category="deluxe">
+                    <div class="room-image-large">
+                        <div class="image-placeholder" aria-label="Deluxe Room">
+                            <i class="fas fa-bed"></i>
+                            <p>Deluxe Room</p>
+                        </div>
+                    </div>
+                    <div class="room-details">
+                        <h3>Deluxe Room</h3>
+                        <p class="room-description">Spacious room with garden view, king-size bed, sitting area, and modern amenities. Includes complimentary breakfast.</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-user"></i> 2 Guests</span>
+                            <span><i class="fas fa-bed"></i> King Bed</span>
+                            <span><i class="fas fa-ruler-combined"></i> 35 m²</span>
+                            <span><i class="fas fa-wifi"></i> Free WiFi</span>
+                            <span><i class="fas fa-tv"></i> Smart TV</span>
+                            <span><i class="fas fa-utensils"></i> Breakfast Included</span>
+                        </div>
+                        <div class="room-price-full">
+                            <div class="price">R549<span>/night</span></div>
+                            <a href="booking.html" class="btn btn-primary">Book This Room</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 3 -->
+                <div class="room-card-full" data-category="suite">
+                    <div class="room-image-large">
+                        <div class="image-placeholder" aria-label="Executive Suite">
+                            <i class="fas fa-couch"></i>
+                            <p>Executive Suite</p>
+                        </div>
+                    </div>
+                    <div class="room-details">
+                        <h3>Executive Suite</h3>
+                        <p class="room-description">Luxurious suite with separate living area, private balcony, king-size bedroom, and premium bathroom with jacuzzi.</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-user"></i> 2 Guests</span>
+                            <span><i class="fas fa-bed"></i> King Bed</span>
+                            <span><i class="fas fa-ruler-combined"></i> 55 m²</span>
+                            <span><i class="fas fa-wifi"></i> Free WiFi</span>
+                            <span><i class="fas fa-hot-tub"></i> Jacuzzi</span>
+                            <span><i class="fas fa-wine-glass-alt"></i> Welcome Drink</span>
+                        </div>
+                        <div class="room-price-full">
+                            <div class="price">R629<span>/night</span></div>
+                            <a href="booking.html" class="btn btn-primary">Book This Room</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 4 -->
+                <div class="room-card-full" data-category="family">
+                    <div class="room-image-large">
+                        <div class="image-placeholder" aria-label="Family Suite">
+                            <i class="fas fa-users"></i>
+                            <p>Family Suite</p>
+                        </div>
+                    </div>
+                    <div class="room-details">
+                        <h3>Family Suite</h3>
+                        <p class="room-description">Perfect for families with two separate bedrooms, kitchenette, dining area, and extra space for children's activities.</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-user"></i> 4 Guests</span>
+                            <span><i class="fas fa-bed"></i> 2 Queen Beds</span>
+                            <span><i class="fas fa-ruler-combined"></i> 65 m²</span>
+                            <span><i class="fas fa-wifi"></i> Free WiFi</span>
+                            <span><i class="fas fa-utensils"></i> Kitchenette</span>
+                            <span><i class="fas fa-child"></i> Kids Welcome</span>
+                        </div>
+                        <div class="room-price-full">
+                            <div class="price">R779<span>/night</span></div>
+                            <a href="booking.html" class="btn btn-primary">Book This Room</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 5 -->
+                <div class="room-card-full" data-category="suite">
+                    <div class="room-image-large">
+                        <div class="image-placeholder" aria-label="Presidential Suite">
+                            <i class="fas fa-crown"></i>
+                            <p>Presidential Suite</p>
+                        </div>
+                    </div>
+                    <div class="room-details">
+                        <h3>Presidential Suite</h3>
+                        <p class="room-description">Our most luxurious offering with panoramic views, separate living and dining areas, and exclusive access to premium services.</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-user"></i> 2 Guests</span>
+                            <span><i class="fas fa-bed"></i> King Bed</span>
+                            <span><i class="fas fa-ruler-combined"></i> 85 m²</span>
+                            <span><i class="fas fa-wifi"></i> Free WiFi</span>
+                            <span><i class="fas fa-concierge-bell"></i> Butler Service</span>
+                            <span><i class="fas fa-parking"></i> Private Parking</span>
+                        </div>
+                        <div class="room-price-full">
+                            <div class="price">R699<span>/night</span></div>
+                            <a href="booking.html" class="btn btn-primary">Book This Room</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 6 -->
+                <div class="room-card-full" data-category="standard">
+                    <div class="room-image-large">
+                        <div class="image-placeholder" aria-label="Garden View Room">
+                            <i class="fas fa-leaf"></i>
+                            <p>Garden View Room</p>
+                        </div>
+                    </div>
+                    <div class="room-details">
+                        <h3>Garden View Room</h3>
+                        <p class="room-description">Charming room overlooking our beautiful gardens. Features a queen bed and private balcony to enjoy the scenery.</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-user"></i> 2 Guests</span>
+                            <span><i class="fas fa-bed"></i> Queen Bed</span>
+                            <span><i class="fas fa-ruler-combined"></i> 28 m²</span>
+                            <span><i class="fas fa-wifi"></i> Free WiFi</span>
+                            <span><i class="fas fa-umbrella-beach"></i> Balcony</span>
+                            <span><i class="fas fa-mug-hot"></i> Tea/Coffee</span>
+                        </div>
+                        <div class="room-price-full">
+                            <div class="price">R479<span>/night</span></div>
+                            <a href="booking.html" class="btn btn-primary">Book This Room</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section class="section amenities">
+        <div class="container">
+            <h2 class="section-title">Room Amenities</h2>
+            <p class="section-subtitle">All our rooms include these premium features</p>
+            <div class="amenities-grid">
+                <div class="amenity-item">
+                    <i class="fas fa-wifi"></i>
+                    <h4>Free High-Speed WiFi</h4>
+                    <p>Stay connected with our complimentary high-speed internet access</p>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-utensils"></i>
+                    <h4>Complimentary Breakfast</h4>
+                    <p>Start your day with our delicious breakfast buffet (selected rooms)</p>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-snowflake"></i>
+                    <h4>Climate Control</h4>
+                    <p>Individual air conditioning and heating in every room</p>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-tv"></i>
+                    <h4>Smart TV</h4>
+                    <p>Streaming services and cable channels on high-definition TVs</p>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-coffee"></i>
+                    <h4>Tea/Coffee Maker</h4>
+                    <p>In-room facilities with premium tea and coffee selections</p>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-shower"></i>
+                    <h4>Luxury Bathrooms</h4>
+                    <p>Premium toiletries, hairdryer, and fluffy towels provided</p>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-lock"></i>
+                    <h4>Safe & Security</h4>
+                    <p>In-room safe and 24/7 security for your peace of mind</p>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-concierge-bell"></i>
+                    <h4>Room Service</h4>
+                    <p>24-hour room service available for your convenience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Seng'Khona Guesthouse</h3>
+                    <p>Experience luxury and tranquility in our beautifully appointed guesthouse. Your perfect getaway awaits.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Follow us on Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Follow us on Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Follow us on Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Check our reviews on TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rooms.html">Rooms & Suites</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="booking.html">Booking</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 32 Douglas St, Horizon View, Roodepoort, 1724</p>
+                    <p><i class="fas fa-phone"></i> (+27) 76 923 1586</p>
+                    <p><i class="fas fa-envelope"></i> info@Seng'khonaguesthouse.com</p>
+                    <p><i class="fas fa-clock"></i> Front Desk: 24/7</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe for special offers and updates</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" aria-label="Email for newsletter subscription">
+                        <button type="submit" class="btn btn-small">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Seng'Khona Guesthouse. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
